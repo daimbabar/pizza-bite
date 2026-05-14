@@ -1,0 +1,338 @@
+  <html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIZZA BITE | Perfection in Every Slice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+</head> 
+<body style="background-color:black;color:yellow;">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-yellow/80 backdrop-blur-md border-b border-gray-200/60">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-8">
+                <a href="#" class="text-4*1 font-semibold tracking-tighter text-yellow-900">PIZZA BITE</a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#menu" class="text-sm font-medium text-gray-500 hover:text-yellow-900 transition-colors">Menu</a>
+                    <a href="#deals" class="text-sm font-medium text-gray-500 hover:text-yellow-900 transition-colors">Deals</a>
+                    <a href="#history" class="text-sm font-medium text-gray-500 hover:text-yellow-900 transition-colors">Our Story</a>
+                    <a href="#reviews" class="text-sm font-medium text-gray-500 hover:text-yellow-900 transition-colors">Reviews</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="p-2 text-gray-500 hover:text-gray-900 transition-colors">
+                    <iconify-icon icon="solar:user-linear" stroke-width="1.5" class="text-xl block"></iconify-icon>
+                </button>
+                <button class="relative p-2 text-gray-500 hover:text-gray-900 transition-colors">
+                    <iconify-icon icon="solar:cart-large-2-linear" stroke-width="1.5" class="text-xl block"></iconify-icon>
+                    <span class="absolute top-1 right-1 w-2 h-2 bg-orange-500 rounded-full"></span>
+                </button>
+                <button class="md:hidden p-2 text-gray-500 hover:text-gray-900 transition-colors">
+                    <iconify-icon icon="solar:hamburger-menu-linear" stroke-width="1.5" class="text-xl block"></iconify-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 max-w-7xl mx-auto overflow-hidden">
+        <div class="flex flex-col items-center text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-50 border border-orange-200/60 text-orange-600 text-xs font-medium mb-8">
+                <span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span>
+                New: Truffle Infused Cheese Crust
+            </div>
+            <h1 class="text-5xl md:text-7xl font-semibold tracking-tighter text-yellow-900 mb-6 max-w-4xl">
+                The crust you won't <br class="hidden md:block"> leave on the plate.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-500 font-normal max-w-2xl mb-10">
+                Hand-tossed dough, premium imported ingredients, and our signature mozzarella-stuffed edge that changes the way you experience pizza.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+                <a href="#menu" class="h-11 px-6 rounded-lg bg-gray-900 text-yellow font-medium text-sm flex items-center justify-center hover:bg-gray-800 transition-colors w-full sm:w-auto shadow-[0_1px_2px_rgba(0,0,0,0.12)]">
+                    Order Delivery
+                </a>
+                <a href="#deals" class="h-11 px-6 rounded-lg bg-yellow border border-gray-200 text-gray-900 font-medium text-sm flex items-center justify-center hover:bg-gray-50 transition-colors w-full sm:w-auto shadow-sm">
+                    View Offers
+                </a>
+            </div>
+            
+            <div class="mt-20 w-full relative rounded-2xl overflow-hidden shadow-2xl border border-gray-200/50 bg-yellow">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;q=80&amp;w=2000" alt="Delicious Pizza" class="w-full h-[400px] md:h-[600px] object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="py-20 px-6 bg-yellow border-y border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900 mb-3">Exclusive Deals</h2>
+                    <p class="text-base text-gray-500">Premium taste at an accessible price.</p>
+                </div>
+                <a href="#" class="hidden md:inline-flex items-center gap-1 text-sm font-medium text-orange-600 hover:text-orange-700 transition-colors">
+                    See all deals <iconify-icon icon="solar:arrow-right-linear" stroke-width="1.5"></iconify-icon>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Deal 1 -->
+                <div class="group rounded-2xl border border-gray-200/80 bg-yellow overflow-hidden hover:shadow-lg transition-all duration-300">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute top-4 left-4 z-10 bg-yellow/90 backdrop-blur-sm px-2.5 py-1 rounded text-xs font-semibold text-gray-900 shadow-sm">-20% OFF</div>
+                        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Family Feast" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold tracking-tight text-gray-900 mb-2">The Family Feast</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Two large signature crust pizzas, choice of premium side, and a 2L beverage.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-xs text-gray-400 line-through">$45.00</span>
+                                <span class="text-lg font-semibold text-gray-900">$36.00</span>
+                            </div>
+                            <button class="h-9 px-4 rounded-md bg-gray-50 text-gray-900 font-medium text-sm border border-gray-200 hover:bg-gray-100 transition-colors">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="group rounded-2xl border border-gray-200/80 bg-yellow overflow-hidden hover:shadow-lg transition-all duration-300">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute top-4 left-4 z-10 bg-orange-500 px-2.5 py-1 rounded text-xs font-semibold text-yellow shadow-sm">LUNCH SPECIAL</div>
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Solo Craving" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold tracking-tight text-gray-900 mb-2">Solo Craving</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">One medium pizza with our classic cheese crust and a canned beverage.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-lg font-semibold text-gray-900">$18.50</span>
+                            </div>
+                            <button class="h-9 px-4 rounded-md bg-gray-50 text-gray-900 font-medium text-sm border border-gray-200 hover:bg-gray-100 transition-colors">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="group rounded-2xl border border-gray-200/80 bg-yellow overflow-hidden hover:shadow-lg transition-all duration-300">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute top-4 left-4 z-10 bg-gray-900 px-2.5 py-1 rounded text-xs font-semibold text-yellow shadow-sm">AFTER 9 PM</div>
+                         <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&q=80&w=2000" alt="Fried Chicken and Fries" class="w-full h-[400px] md:h-[600px] object-cover"> alt="Midnight Duo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold tracking-tight text-gray-900 mb-2<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=800" alt="Midnight Duo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">">Midnight Duo</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Buy any large pizza in the opning and get the second one at 50% off. Perfect for late nights.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-lg font-semibold text-gray-900">BOGO 50%</span>
+                            </div>
+                            <button class="h-9 px-4 rounded-md bg-gray-50 text-gray-900 font-medium text-sm border border-gray-200 hover:bg-gray-100 transition-colors">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+               
+<!-- deal 4 -->
+               <div class="group rounded-2xl border border-gray-200/80 bg-yellow overflow-hidden hover:shadow-lg transition-all duration-300">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute top-4 left-4 z-10 bg-gray-900 px-2.5 py-1 rounded text-xs font-semibold text-yellow shadow-sm">AFTER 3 PM</div>
+                         <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200" alt="Ultimate Burger Feast"class="w-full h-[400px] md:h-[600px] object-cover"> 
+                    </div>
+                    <div class="p-6">
+                    <h3 class="text-xl font-semibold tracking-tight text-gray-900 mb-2 <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200" alt="Ultimate Burger Feast"class="w-full h-[400px] md:h-[600px] object-cover">Ultimate Burger Feast</h4>
+                    <p class="text-sm text-gray-500 mb-4 line-clamp-2">Buy any burger in the opening and get the second one at 50% off. Perfect for couples.</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-lg font-semibold text-gray-900">BOGO 50%</span>
+                            </div>
+                            <button class="h-9 px-4 rounded-md bg-gray-50 text-gray-900 font-medium text-sm border border-gray-200 hover:bg-gray-100 transition-colors">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+
+</div>
+    </section>
+    <div class="group rounded-2xl border border-gray-200/80 bg-yellow overflow-hidden hover:shadow-lg transition-all duration-300">
+    <div class="h-48 overflow-hidden relative">
+        <div class="absolute top-4 left-4 z-10 bg-red-500 px-2.5 py-1 rounded text-xs font-semibold text-yellow shadow-sm">HOT DEAL</div>
+        <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&q=80&w=800" alt="Fries Combo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+    </div>
+    <div class="p-6">
+        <h3 class="text-xl font-semibold tracking-tight text-gray-900 mb-2">Loaded Fries</h3>
+        <p class="text-sm text-gray-500 mb-4">Crispy golden fries with spicy sauce and cheese topping.</p>
+        <div class="flex items-center justify-between">
+            <span class="text-lg font-semibold text-gray-900">$8.99</span>
+            <button class="h-9 px-4 rounded-md bg-gray-50 text-gray-900 font-medium text-sm border border-gray-200 hover:bg-gray-100 transition-colors">Add</button>
+        </div>
+    </div>
+</div>
+    <!-- History Section -->
+    <section id="history" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 relative">
+                <div class="absolute -inset-4 bg-gray-100 rounded-3xl -z-10"></div>
+                 <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&q=80&w=1000" alt="Fried Chicken Pieces" class="rounded-2xl shadow-md border border-gray-200/50 w-full h-[500px] object-cover">
+                <div class="absolute -bottom-6 -right-6 bg-yellow p-6 rounded-2xl shadow-xl border border-gray-100 hidden lg:block">
+                    <div class="flex items-center gap-3 mb-2">
+                        <iconify-icon icon="solar:cup-star-linear" stroke-width="1.5" class="text-2xl text-orange-500"></iconify-icon>
+                        <span class="text-lg font-semibold text-gray-900">Est. 2026</span>
+                    </div>
+                    <p class="text-xs text-gray-500 font-medium">Over a decade of perfection.</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-gray-900 mb-6">It started with a simple question.</h2>
+                <div class="space-y-4 text-base text-gray-600">
+                    <p>
+                        Why is the crust always left behind? in early or 2026, our founders, Sadaqat and Rafaqat, realized that the end of a pizza slice was often an afterthought—a dry, flavorless handle for the good stuff.
+                    </p>
+                    <p>
+                        They spent eighteen months experimenting in a tiny kitchen, testing different dough hydrations and cheese blends. The goal wasn't just to stuff cheese into the edge, but to bake it directly into the structure of the dough.
+                    </p>
+                    <p>
+                        The result was Pizza Bite. A meticulously crafted, hand-folded edge that oozes premium mozzarella with every bite. Today, we're proud to say we didn't just change our recipe; we changed the way people finish their meals.
+                    </p>
+                </div>
+                <div class="mt-8 flex items-center gap-6 pt-6 border-t border-gray-200">
+                    <div>
+                        <div class="text-3xl font-semibold tracking-tight text-gray-900">1M+</div>
+                        <div class="text-xs font-medium text-gray-500 uppercase tracking-widest mt-1">Burgers and Pizzas Served</div>
+                    </div>
+                    <div class="w-px h-12 bg-gray-200"></div>
+                    <div>
+                        <div class="text-3xl font-semibold tracking-tight text-gray-900">100%</div>
+                        <div class="text-xs font-medium text-gray-500 uppercase tracking-widest mt-1">Real Mozzarella</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 px-6 bg-gray-900 text-yellow">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight mb-4">Don't just take our word for it.</h2>
+                <p class="text-base text-gray-400">See what our customers have to say about the Bites that changed everything.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-yellow/5 border border-yellow/10 rounded-2xl p-8 backdrop-blur-sm">
+                    <div class="flex items-center gap-1 mb-6 text-orange-400">
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                    </div>
+                    <p class="text-base text-gray-300 mb-8 leading-relaxed">
+                        "I used to be the person who left the crusts in the box. Not anymore. The garlic butter glaze combined with the melted cheese inside is dangerously good."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-orange-500/20 text-orange-300 flex items-center justify-center font-semibold text-sm">SM</div>
+                        <div>
+                            <div class="text-sm font-medium text-yellow">Sara James</div>
+                            <div class="text-xs text-gray-500">Verified Buyer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-yellow/5 border border-yellow/10 rounded-2xl p-8 backdrop-blur-sm">
+                    <div class="flex items-center gap-1 mb-6 text-orange-400">
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                    </div>
+                    <p class="text-base text-gray-300 mb-8 leading-relaxed">
+                        "The Family Feast deal is my go-to for game nights. Quality hasn't dropped once in the past 1 month I've been ordering. Truly the best pizza in the city."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-blue-500/20 text-blue-300 flex items-center justify-center font-semibold text-sm">MR</div>
+                        <div>
+                            <div class="text-sm font-medium text-yellow">Fatima</div>
+                            <div class="text-xs text-gray-500">Loyal Customer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-yellow/5 border border-yellow/10 rounded-2xl p-8 backdrop-blur-sm">
+                    <div class="flex items-center gap-1 mb-6 text-orange-400">
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-fall-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
+                        <iconify-icon icon="solar:star-line-duotone" stroke-width="1.5" class="text-xl opacity-50"></iconify-icon>
+                    </div>
+                    <p class="text-base text-gray-300 mb-8 leading-relaxed">
+                        "Incredible flavor profile. The sauce is perfectly balanced, not too sweet. Deducted one star only because I wish they delivered slightly outside their current radius!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-300 flex items-center justify-center font-semibold text-sm">AK</div>
+                        <div>
+                            <div class="text-sm font-medium text-yellow">ali hamza.</div>
+                            <div class="text-xs text-gray-500">Local Guide</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-yellow border-t border-gray-200 pt-16 pb-8 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="md:col-span-2">
+                <a href="#" class="text-4*1 font-semibold tracking-tighter text-gray-900 block mb-4">PIZZABITE</a>
+                <p class="text-sm text-gray-500 max-w-sm mb-6">
+                    Redefining the pizza experience, one stuffed crust at a time. Handcrafted daily with organic ingredients.
+                </p>
+                <div class="flex items-center gap-4 text-gray-400">
+                    <a href="#" class="hover:text-gray-900 transition-colors"><iconify-icon icon="solar:camera-linear" stroke-width="1.5" class="text-2xl"></iconify-icon></a>
+                    <a href="#" class="hover:text-gray-900 transition-colors"><iconify-icon icon="solar:letter-linear" stroke-width="1.5" class="text-2xl"></iconify-icon></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-sm font-semibold text-gray-900 mb-4">Explore</h4>
+                <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Full Menu</a></li>
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Current Deals</a></li>
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Catering</a></li>
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Gift Cards</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-semibold text-gray-900 mb-4">Company</h4>
+                <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Our Story</a></li>
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Careers</a></li>
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Locations</a></li>
+                    <li><a href="#" class="hover:text-gray-900 transition-colors">Contact Support</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto pt-8 border-t border-gray-100 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-xs text-gray-400 font-medium">© 2026 PIZZA BITE Inc. All rights reserved.</p>
+            <div class="flex items-center gap-6 text-xs text-gray-400 font-medium">
+                <a href="#" class="hover:text-gray-900 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-gray-900 transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
